@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Your Cart</h1>
+        <a href="/">Home</a>
+    </header>
+
+    <div class="cart-container">
+        <% cart.forEach(item => { %>
+            <div class="cart-item">
+                <h3><%= item.product.name %></h3>
+                <p>₹<%= item.product.price %> x <%= item.quantity %></p>
+            </div>
+        <% }) %>
+    </div>
+</body>
+</html>
